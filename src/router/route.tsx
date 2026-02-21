@@ -6,7 +6,6 @@ import RootPage from "@/pages/Root";
 import LoginPage from "@/pages/login";
 import OrganisationPage from "@/pages/organisation";
 import OrgEventsPage from "@/pages/events";
-import SpecificEventDashboardPage from "@/pages/event-dashboard";
 import SpecificEventGroupsPage from "@/pages/event-groups";
 import SpecificEventTasksPage from "@/pages/event-tasks";
 import OrganiserDashboardPage from "@/pages/organiser-dashboard";
@@ -15,6 +14,9 @@ import SpecificEventAttendeesPage from "@/pages/event-attendees";
 import SpecificCheckinAttendeesPage from "@/pages/checkin-attendees";
 import StaffScanPage from "@/pages/checkin-attendees/staff-scan";
 import AttendeeScanPage from "@/pages/checkin-attendees/attendee-scan";
+import EventDashboardPage from "@/pages/event-dashboard";
+import SettingsPage from "@/pages/settings";
+import AuditLogsPage from "@/pages/audit-logs";
 
 const router = createBrowserRouter([
   {
@@ -40,7 +42,7 @@ const router = createBrowserRouter([
           { path: "events", element: <OrgEventsPage /> },
           {
             path: "event/:id/dashboard",
-            element: <SpecificEventDashboardPage />,
+            element: <EventDashboardPage />,
           },
           {
             path: "event/:id/groups",
@@ -62,6 +64,16 @@ const router = createBrowserRouter([
           {
             path: "event-attendees/staff-scan",
             element: <StaffScanPage />,
+          },
+          // Audit logs
+          {
+            path: "audit-logs",
+            element: <AuditLogsPage />,
+          },
+          // Settings page
+          {
+            path: "settings",
+            element: <SettingsPage />,
           },
         ],
       },
