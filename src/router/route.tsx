@@ -15,11 +15,16 @@ import SpecificCheckinAttendeesPage from "@/pages/checkin-attendees";
 import StaffScanPage from "@/pages/checkin-attendees/staff-scan";
 import AttendeeScanPage from "@/pages/checkin-attendees/attendee-scan";
 import EventDashboardPage from "@/pages/event-dashboard";
+import SettingsPage from "@/pages/settings";
+import AuditLogsPage from "@/pages/audit-logs";
 
 const router = createBrowserRouter([
   {
     path: "/login",
-    element: <LoginPage />,
+    element: <>
+    <h1>hello world</h1>
+    <LoginPage />
+    </>,
   },
 
   {
@@ -62,6 +67,16 @@ const router = createBrowserRouter([
           {
             path: "event-attendees/staff-scan",
             element: <StaffScanPage />,
+          },
+          // Audit logs
+          {
+            path: "audit-logs",
+            element: <AuditLogsPage />,
+          },
+          // Settings page
+          {
+            path: "settings",
+            element: <SettingsPage />,
           },
         ],
       },
